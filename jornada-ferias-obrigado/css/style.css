@@ -1,0 +1,65 @@
+/* Jornada de Férias com Jesus – página de obrigado + upsell */
+:root{
+  --ceu:#5EC4F2; --areia:#F6E3B4; --coral:#FF6F59; --coral-btn:#E4503A; --coral-d:#B8392A;
+  --verde-agua:#12A39A; --verde-t:#0B7A73; --azul:#0B4F7C;
+  --texto:#173246; --muted:#43596A; --bg:#FFFBF1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:16px;line-height:1.5;color:var(--texto);background:var(--bg);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+.wrap{max-width:480px;margin:0 auto;padding:0 18px}
+
+/* 1 */
+.confirmado{background:var(--verde-t);color:#fff;padding:12px 18px;text-align:center;line-height:1.4}
+.confirmado p{max-width:460px;margin:0 auto}
+
+/* 2 */
+.gancho{background:linear-gradient(180deg,var(--ceu) 0%,#A9E0F8 70%,var(--bg) 100%);padding:18px 0 8px;text-align:center}
+.continua{display:inline-block;background:#fff;color:var(--azul);font-weight:700;padding:2px 12px;border-radius:99px}
+.gancho h1{margin-top:10px;font-size:25px;line-height:1.22;font-weight:800;color:var(--azul)}
+.gancho .sub{margin-top:8px;color:#123A57}
+
+/* 3 */
+.produto{margin-top:4px}
+.mockup{width:100%;max-width:340px;margin:0 auto}
+.ck{list-style:none;margin-top:6px}
+.ck li{position:relative;padding-left:30px;margin:8px 0}
+.ck li::before{content:"";position:absolute;left:0;top:2px;width:21px;height:21px;border-radius:50%;background:var(--verde-t)}
+.ck li::after{content:"";position:absolute;left:7.5px;top:6px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+
+/* 4 */
+.carrossel{margin:18px 0 4px}
+.car-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:6px 14% 10px;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track.fluido{scroll-snap-type:none;scroll-behavior:auto}
+.slide{flex:0 0 72%;max-width:340px;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center}
+.slide img{width:auto;max-width:100%;max-height:300px;border-radius:6px;box-shadow:0 6px 18px rgba(11,79,124,.22);background:#fff}
+.slide figcaption{margin-top:8px;font-weight:600;text-align:center;line-height:1.3}
+.dots{display:flex;justify-content:center;gap:7px}
+.dots span{width:9px;height:9px;border-radius:50%;background:#C9D9E4;transition:all .2s}
+.dots span.on{background:var(--azul);width:22px;border-radius:99px}
+
+/* 5 */
+.oferta{margin-top:20px;padding:20px 16px 8px;border-radius:20px;background:#fff;border:3px solid var(--coral);box-shadow:0 12px 28px rgba(255,111,89,.18);text-align:center}
+.oferta-txt{font-size:18px;font-weight:600;line-height:1.35}
+.preco{display:block;margin-top:4px;font-size:40px;line-height:1.1;font-weight:800;color:var(--azul)}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:14px 18px;border-radius:14px;font-weight:700;font-size:19px;line-height:1.25;text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .08s}
+.btn-coral{margin-top:14px;background:var(--coral-btn);color:#fff;box-shadow:0 4px 0 var(--coral-d),0 10px 20px rgba(228,80,58,.25)}
+.btn-coral:active{transform:translateY(3px);box-shadow:0 1px 0 var(--coral-d)}
+.btn-azul{background:var(--azul);color:#fff;margin-top:14px}
+.garantia{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--verde-t);font-weight:600;text-align:left}
+.garantia svg{flex:0 0 30px;width:30px;height:30px;fill:#fff;stroke:var(--verde-t);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+
+/* 6 */
+.recusa{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:4px;color:#5A6B78;text-decoration:underline;text-underline-offset:3px}
+
+/* 7 */
+.fim{margin-top:40px;padding:22px 16px;border-radius:20px;background:var(--areia);text-align:center;scroll-margin-top:16px}
+.fim h2{font-size:24px;font-weight:800;color:var(--azul)}
+.fim p{margin-top:6px}
+
+.rodape{margin:32px 0 24px;text-align:center;color:#5A6B78}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pedido confirmado! | Brinca Lume</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E7F78">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1127338279854037');
+fbq('track','PageView');
+if(/[?&]fbdebug=1(&|$)/.test(location.search))console.log('[fbq] track PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1127338279854037&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 1. Confirmação -->
+<div class="confirmado" role="status">
+  <p><strong>✅ Pedido confirmado!</strong> Seu PDF chega no e-mail cadastrado em alguns minutos. Confira também a caixa de spam.</p>
+</div>
+
+<main>
+  <!-- 2. Gancho -->
+  <section class="gancho">
+    <div class="wrap">
+      <p class="continua">Depois da Jornada até Belém</p>
+      <h1>Espere! A sua Jornada não precisa acabar no Natal. ⭐</h1>
+      <p class="sub">Depois do presépio montado, vêm as férias. Que tal continuar com um herói da Bíblia por dia?</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <!-- 3. Mockup + benefícios -->
+    <section class="produto">
+      <img class="mockup" src="img/mockup-ferias.webp" width="1100" height="811" fetchpriority="high"
+           alt="Páginas da Jornada de Férias com Jesus com heróis da Bíblia e atividades">
+      <ul class="ck">
+        <li>30 heróis da Bíblia, um por dia de férias</li>
+        <li>30 atividades curtinhas (contar, traçar, labirinto, ligar...)</li>
+        <li>30 cartas colecionáveis para recortar + certificado de Colecionador de Heróis</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- 4. Carrossel -->
+  <div class="carrossel" aria-label="Páginas da Jornada de Férias">
+    <div class="car-track" id="carTrack">
+      <figure class="slide"><img src="img/cartas-herois.webp" width="900" height="1272" loading="lazy" alt="Página de cartas colecionáveis dos heróis da Bíblia para recortar"><figcaption>Cartas colecionáveis dos heróis</figcaption></figure>
+      <figure class="slide"><img src="img/pagina-dia-ferias.webp" width="900" height="1272" loading="lazy" alt="Página do dia da Jornada de Férias com história e atividade"><figcaption>Página do dia: um herói e uma atividade</figcaption></figure>
+    </div>
+    <div class="dots" id="carDots" aria-hidden="true"><span class="on"></span><span></span></div>
+  </div>
+
+  <div class="wrap">
+    <!-- 5. Oferta -->
+    <section class="oferta" id="oferta">
+      <p class="oferta-txt">Só para quem acabou de comprar a Jornada até Belém: <strong class="preco">R$ 20</strong></p>
+      <button type="button" class="btn btn-coral" id="btnSim">Sim, quero a Jornada de Férias</button>
+      <!-- 8. Garantia -->
+      <p class="garantia">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10l16-6z"/><path d="M17 24l5 5 9-10"/></svg>
+        7 dias de garantia também na Jornada de Férias.
+      </p>
+      <!-- 6. Recusa -->
+      <a class="recusa" href="#fim" id="btnNao">Não, obrigado. Quero só o que já comprei.</a>
+    </section>
+
+    <!-- DOWNSELL -->
+    <!-- Espaço reservado para o downsell (não exibir nada por enquanto). -->
+    <!-- /DOWNSELL -->
+
+    <!-- 7. Fim -->
+    <section class="fim" id="fim">
+      <h2>Tudo certo!</h2>
+      <p>Aproveite a Jornada até Belém. Qualquer dúvida, é só responder o e-mail de entrega.</p>
+      <a class="btn btn-azul" id="linkInsta" href="https://www.instagram.com/brincalume_" target="_blank" rel="noopener">Seguir a Brinca Lume no Instagram</a>
+    </section>
+  </div>
+
+  <footer class="rodape">© <span id="ano">2026</span> Brinca Lume</footer>
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>

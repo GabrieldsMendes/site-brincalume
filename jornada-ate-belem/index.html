@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jornada até Belém – uma peça por dia até o Natal | Brinca Lume</title>
+<meta name="description" content="Uma história curta, uma atividade e uma peça do presépio para recortar e montar por dia. No último dia, o presépio está completo.">
+<meta name="theme-color" content="#C8102E">
+<meta property="og:title" content="Jornada até Belém – uma peça por dia até o Natal">
+<meta property="og:description" content="Este Natal, o presépio vai ser montado pela criança. Uma peça por dia.">
+<meta property="og:image" content="img/mockup-completa.webp">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1127338279854037');
+fbq('track','PageView');
+if(/[?&]fbdebug=1(&|$)/.test(location.search))console.log('[fbq] track PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1127338279854037&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap">
+<link rel="preload" as="image" href="img/mockup-completa.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="festa" aria-hidden="true"></div>
+
+<main id="app">
+
+  <!-- ============ TELA 0 – ABERTURA ============ -->
+  <section class="tela tela-hero" id="t0" data-tela="0">
+    <div class="wrap">
+      <p class="marca">Brinca Lume</p>
+      <p class="kicker">Para crianças • Natal com Jesus</p>
+      <h1>Este Natal, o presépio vai ser montado pela criança. <span>Uma peça por dia.</span></h1>
+      <p class="sub">Uma história curta, uma atividade e uma peça do presépio para recortar e montar. No último dia, o presépio está completo.</p>
+      <img class="hero-img" src="img/mockup-completa.webp" width="1100" height="811" fetchpriority="high"
+           alt="Páginas da Jornada até Belém: capa com o estábulo sob a estrela, molde 3D de Maria e molde do estábulo">
+      <button type="button" class="btn btn-red btn-big" id="btnStart">Descobrir quando o nosso presépio fica pronto →</button>
+    </div>
+  </section>
+
+  <!-- ============ TELAS 1 a 3 – QUIZ ============ -->
+  <section class="tela tela-quiz" id="t1" data-tela="1" hidden>
+    <div class="wrap">
+      <div class="quiz-top">
+        <button type="button" class="voltar" data-voltar>← voltar</button>
+        <span class="prog-label">1/3</span>
+      </div>
+      <div class="prog" aria-hidden="true"><span style="width:33.34%"></span></div>
+      <h2 class="pergunta">Quantos anos tem a criança?</h2>
+      <div class="opcoes" data-campo="idade">
+        <button type="button" class="opcao" data-valor="-4 anos">-4 anos</button>
+        <button type="button" class="opcao" data-valor="4-6 anos">4-6 anos</button>
+        <button type="button" class="opcao" data-valor="+6 anos">+6 anos</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="tela tela-quiz" id="t2" data-tela="2" hidden>
+    <div class="wrap">
+      <div class="quiz-top">
+        <button type="button" class="voltar" data-voltar>← voltar</button>
+        <span class="prog-label">2/3</span>
+      </div>
+      <div class="prog" aria-hidden="true"><span style="width:66.67%"></span></div>
+      <h2 class="pergunta">Quando vocês querem começar?</h2>
+      <div class="opcoes" data-campo="inicio">
+        <button type="button" class="opcao" data-valor="hoje">Hoje</button>
+        <button type="button" class="opcao" data-valor="amanha">Amanhã</button>
+        <button type="button" class="opcao" data-valor="fds">No fim de semana</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="tela tela-quiz" id="t3" data-tela="3" hidden>
+    <div class="wrap">
+      <div class="quiz-top">
+        <button type="button" class="voltar" data-voltar>← voltar</button>
+        <span class="prog-label">3/3</span>
+      </div>
+      <div class="prog" aria-hidden="true"><span style="width:100%"></span></div>
+      <h2 class="pergunta">A jornada vai ser feita…</h2>
+      <div class="opcoes" data-campo="publico">
+        <button type="button" class="opcao" data-valor="casa">Em casa</button>
+        <button type="button" class="opcao" data-valor="turma">Com a minha turma (escola/igreja)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TELA 4 – RESULTADO + CAPTURA ============ -->
+  <section class="tela tela-res" id="t4" data-tela="4" hidden>
+    <div class="wrap">
+      <div class="res-topo">
+        <img class="res-mapa" src="img/mapa-jornada.webp" width="900" height="1272" loading="lazy"
+             alt="Mapa da Jornada: caminho com 15 casas para marcar cada dia até o presépio ficar pronto">
+        <div>
+          <h2 class="res-titulo" id="resTitulo"></h2>
+          <p class="res-texto" id="resTexto"></p>
+        </div>
+      </div>
+
+      <form class="captura" id="formLead" novalidate>
+        <p class="cap-texto"><strong>Deixe aqui seu número e receba um pacote exclusivo no WhatsApp:</strong> 3 enfeites bíblicos para a árvore, para colorir e pendurar.</p>
+
+        <label class="campo" for="fNome">Nome
+          <input id="fNome" name="nome" type="text" autocomplete="given-name" maxlength="60">
+        </label>
+        <p class="erro" id="eNome" aria-live="polite"></p>
+
+        <label class="campo" for="fZap">WhatsApp com DDD
+          <input id="fZap" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(00) 00000-0000" maxlength="15">
+        </label>
+        <p class="erro" id="eZap" aria-live="polite"></p>
+
+        <label class="aceite">
+          <input type="checkbox" id="fOk">
+          <span>Aceito receber mensagens da Brinca Lume no WhatsApp.</span>
+        </label>
+        <p class="erro" id="eOk" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-red">Quero meu pacote e ver o plano</button>
+        <button type="button" class="link-discreto" id="btnPular">ver o plano sem deixar meu número</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ TELA 5 – OFERTA ============ -->
+  <section class="tela tela-oferta" id="t5" data-tela="5" hidden>
+
+    <!-- Bloco de topo (cabe em 390×700) -->
+    <p class="ola" id="ola" hidden></p>
+    <div class="faixa" id="faixa"></div>
+
+    <div class="wrap">
+      <div class="como">
+        <img class="como-img" src="img/mockup-completa.webp" width="1100" height="811" loading="lazy"
+             alt="Páginas da Jornada até Belém Completa">
+        <ul class="passos" aria-label="Como funciona">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>
+            <span><b>Ouça</b> a história</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5l4 4L8 20H4v-4L15.5 4.5z"/><path d="M13 7l4 4"/></svg>
+            <span><b>Faça</b> a atividade</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5L20 18M8.5 16.5L20 6"/></svg>
+            <span><b>Monte</b> a peça do dia</span>
+          </li>
+        </ul>
+      </div>
+
+      <article class="card-top">
+        <span class="selo">MAIS VENDIDO</span>
+        <h2>Jornada até Belém Completa</h2>
+        <ul class="ck">
+          <li>Presépio 3D com 15 peças</li>
+          <li>História e atividade de cada dia</li>
+          <li>Vila de Belém, certificado e bônus</li>
+        </ul>
+        <p class="preco">R$ 27</p>
+        <button type="button" class="btn btn-red" data-comprar="completa" data-pos="topo">Quero a Jornada Completa</button>
+      </article>
+    </div>
+
+    <!-- Carrossel -->
+    <div class="carrossel" id="carrossel" aria-label="Partes reais do produto">
+      <div class="car-track" id="carTrack">
+        <figure class="slide"><img src="img/carrossel-0-presepio-montado.webp" width="1600" height="1200" loading="lazy" alt="Ilustração do presépio montado com Maria, José, Menino Jesus, anjo, pastores, magos e animais"><figcaption>Ilustração do presépio montado</figcaption></figure>
+        <figure class="slide"><img src="img/carrossel-1-maria-3d.webp" width="900" height="1272" loading="lazy" alt="Página do molde 3D de Maria para recortar, enrolar e montar"><figcaption>Maria em 3D: recorte, enrole e monte</figcaption></figure>
+        <figure class="slide"><img src="img/carrossel-2-pagina-do-dia.webp" width="900" height="1272" loading="lazy" alt="Página do dia com a história, a atividade e a peça"><figcaption>Página do dia: ouça, faça e monte</figcaption></figure>
+        <figure class="slide"><img src="img/carrossel-3-estabulo-3d.webp" width="900" height="1272" loading="lazy" alt="Molde do estábulo para dobrar"><figcaption>O estábulo de dobrar</figcaption></figure>
+        <figure class="slide"><img src="img/carrossel-4-burrinho-3d.webp" width="900" height="1272" loading="lazy" alt="Molde do burrinho que fica em pé"><figcaption>O burrinho que fica em pé</figcaption></figure>
+        <figure class="slide"><img src="img/carrossel-5-mapa-da-jornada.webp" width="900" height="1272" loading="lazy" alt="Mapa da Jornada para marcar cada dia"><figcaption>Mapa da Jornada</figcaption></figure>
+        <figure class="slide"><img src="img/carrossel-6-vila-de-belem.webp" width="900" height="1272" loading="lazy" alt="Página da Vila de Belém para montar"><figcaption>Vila de Belém (só na Completa)</figcaption></figure>
+        <figure class="slide"><img src="img/carrossel-7-certificado.webp" width="900" height="1272" loading="lazy" alt="Certificado de conclusão da Jornada"><figcaption>Certificado (só na Completa)</figcaption></figure>
+        <figure class="slide"><img src="img/carrossel-8-bonus-cartoes.webp" width="900" height="1272" loading="lazy" alt="Cartões de Natal para colorir"><figcaption>Bônus: cartões para colorir (só na Completa)</figcaption></figure>
+      </div>
+      <div class="dots" id="carDots" aria-hidden="true"></div>
+    </div>
+
+    <div class="wrap">
+      <!-- O que vem -->
+      <section class="bloco inclui">
+        <h2 class="tit">O que vem na Jornada</h2>
+        <ul class="ck">
+          <li>15 passos com história, atividade e peça do dia</li>
+          <li>Todas as peças do presépio para recortar e montar (Maria, José, Menino Jesus, manjedoura, pastores, magos, animais, estrela)</li>
+          <li>Vila de Belém de montar para o cenário</li>
+          <li>Mapa da jornada para marcar cada dia</li>
+          <li>Certificado de conclusão</li>
+          <li>Bônus: Cartões de Natal para colorir</li>
+          <li>PDF colorido para imprimir em A4. Chega no e-mail logo após a confirmação do pagamento.</li>
+        </ul>
+      </section>
+
+      <!-- Planos -->
+      <section class="bloco planos" id="planos">
+        <p class="planos-intro" id="planosIntro"></p>
+
+        <article class="plano plano-completa">
+          <span class="selo">MAIS VENDIDO</span>
+          <img src="img/mockup-completa.webp" width="1100" height="811" loading="lazy" alt="Páginas da Jornada até Belém Completa">
+          <h3>Jornada até Belém: Completa</h3>
+          <ul class="ck">
+            <li>15 peças 3D coloridas do presépio para recortar e montar</li>
+            <li>A história do Natal em 15 partes</li>
+            <li>PDF para imprimir em A4</li>
+          </ul>
+          <div class="so-completa">
+            <p class="so-tit">SÓ NA COMPLETA</p>
+            <ul class="ck">
+              <li>15 atividades do dia (traçar, labirinto, contar, ligar pontos...)</li>
+              <li>Vila de Belém para montar: casinhas, palmeiras e poço</li>
+              <li><b class="bonus">BÔNUS:</b> Plano e Mapa da Jornada para marcar cada dia</li>
+              <li><b class="bonus">BÔNUS:</b> Certificado de conclusão</li>
+              <li><b class="bonus">BÔNUS:</b> Oração de Natal para ler em família</li>
+              <li><b class="bonus">BÔNUS:</b> 6 Cartões de Natal para colorir</li>
+            </ul>
+          </div>
+          <p class="preco">R$ 27</p>
+          <button type="button" class="btn btn-red" data-comprar="completa" data-pos="planos">Quero a Jornada Completa</button>
+        </article>
+
+        <article class="plano plano-basico">
+          <img src="img/mockup-basico.webp" width="1100" height="811" loading="lazy" alt="Páginas da Jornada até Belém Básico">
+          <h3>Jornada até Belém: Básico</h3>
+          <ul class="ck ck-cinza">
+            <li>15 peças 3D coloridas do presépio para recortar e montar</li>
+            <li>A história do Natal em 15 partes</li>
+            <li>PDF para imprimir em A4</li>
+          </ul>
+          <p class="preco preco-cinza">R$ 15</p>
+          <button type="button" class="btn btn-outline" id="btnBasico">Quero o Básico</button>
+        </article>
+      </section>
+
+      <!-- Garantia -->
+      <section class="bloco garantia">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10l16-6z"/><path d="M17 24l5 5 9-10"/></svg>
+        <div>
+          <h2>Garantia de 7 dias</h2>
+          <p>Se não gostar, devolvemos todo o seu dinheiro.</p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="bloco faq">
+        <h2 class="tit">Perguntas frequentes</h2>
+        <details><summary>É físico?</summary><p>Não, é PDF para imprimir.</p></details>
+        <details><summary>Para qual idade?</summary><p>Para crianças; os menores fazem com a ajuda de um adulto.</p></details>
+        <details><summary>Precisa de papel especial?</summary><p>Funciona em sulfite; papel 180 g deixa as peças firmes.</p></details>
+        <details><summary>E se eu começar depois?</summary><p>O plano tem versão acelerada.</p></details>
+        <details><summary>Serve para igreja/escola?</summary><p>Sim, imprima quantas vezes quiser.</p></details>
+      </section>
+    </div>
+
+    <footer class="rodape">© <span id="ano">2026</span> Brinca Lume</footer>
+  </section>
+</main>
+
+<!-- Botão fixo (mobile) -->
+<div class="sticky-cta" id="stickyCta" hidden>
+  <button type="button" class="btn btn-red" id="btnVerPlanos">Ver os planos</button>
+</div>
+
+<!-- Popup de oferta -->
+<div class="modal" id="popup" role="dialog" aria-modal="true" aria-labelledby="popTitulo" hidden>
+  <div class="modal-caixa">
+    <button type="button" class="modal-x" data-fechar aria-label="Fechar">×</button>
+    <h2 id="popTitulo">Espere! Leve a Jornada Completa por <span class="js-preco-oferta"></span></h2>
+    <div class="pop-corpo">
+      <img src="img/capa-completa-popup.webp" width="400" height="565" loading="lazy" alt="Capa da Jornada até Belém Completa">
+      <p>Por pouco a mais, vocês ganham também as 15 atividades do dia, a Vila de Belém, o certificado e os cartões de Natal para colorir.</p>
+    </div>
+    <button type="button" class="btn btn-red" id="btnOferta">Quero a Completa por <span class="js-preco-oferta"></span></button>
+    <button type="button" class="link-discreto" id="btnSoBasico">Não, quero só o Básico por R$ 15</button>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
