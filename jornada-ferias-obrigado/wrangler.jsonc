@@ -1,6 +1,0 @@
-{
-  // Site estático: publica esta pasta inteira como está, sem build.
-  "name": "jornadadeferias",
-  "compatibility_date": "2026-11-01",
-  "assets": { "directory": "." }
-}
