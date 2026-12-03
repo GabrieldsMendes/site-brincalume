@@ -62,4 +62,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .fim p{margin-top:6px}
 
 .rodape{margin:32px 0 24px;text-align:center;color:#5A6B78}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* Botões pulsantes */
+@keyframes pulsar{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.btn{animation:pulsar 1.6s ease-in-out infinite;will-change:transform}
+.btn:active{animation:none}

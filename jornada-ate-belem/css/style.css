@@ -163,3 +163,8 @@ body.travado{overflow:hidden}
   .sticky-cta{display:none!important}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* Botões pulsantes */
+@keyframes pulsar{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.btn{animation:pulsar 1.6s ease-in-out infinite;will-change:transform}
+.btn:active{animation:none}
