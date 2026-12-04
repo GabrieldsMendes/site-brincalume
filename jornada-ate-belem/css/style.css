@@ -168,3 +168,12 @@ body.travado{overflow:hidden}
 @keyframes pulsar{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
 .btn{animation:pulsar 1.6s ease-in-out infinite;will-change:transform}
 .btn:active{animation:none}
+
+/* Foto do produto no card do topo */
+.card-top-img{display:block;width:100%;max-width:300px;max-height:170px;object-fit:contain;margin:6px auto 8px}
+
+/* Prova social */
+.prova{margin:26px 0 4px}
+.prova .tit{padding:0 18px;text-align:center}
+.prova-aviso{text-align:center;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7A6E66;margin:4px 0 0}
+.carrossel-prova{margin-top:8px}

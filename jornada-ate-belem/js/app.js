@@ -376,6 +376,11 @@ function carrosselFluido(trk, dotsSel, pxPorSegundo) {
   if (!semMovimento) requestAnimationFrame(quadro);
 }
 carrosselFluido(track, '#carDots', 45);
+const provaDots = $('#provaDots');
+if (provaDots) {
+  provaDots.innerHTML = $$('.slide', $('#provaTrack')).map((_, i) => '<span' + (i === 0 ? ' class="on"' : '') + '></span>').join('');
+  carrosselFluido($('#provaTrack'), '#provaDots', 45);
+}
 
 /* Botão fixo "Ver os planos" */
 const sticky = $('#stickyCta');
