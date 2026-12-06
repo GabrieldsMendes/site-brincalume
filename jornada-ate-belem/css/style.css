@@ -53,13 +53,13 @@ a{color:var(--red)}
 .opcao.sel::before{border-color:var(--green);background:radial-gradient(circle,var(--green) 0 5px,transparent 6px)}
 
 /* ============ TELA 4 ============ */
-.tela-res{padding:16px 0 32px}
+.tela-res{padding:8px 0 32px}
 .res-topo{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:start}
 .res-mapa{width:96px;border-radius:8px;box-shadow:0 4px 14px rgba(43,27,18,.18)}
 .res-titulo{font-size:21px;line-height:1.25;font-weight:800}
 .res-titulo strong{color:var(--red)}
 .res-texto{margin-top:6px;color:var(--muted)}
-.captura{margin-top:18px;padding:16px;border-radius:var(--radius);background:#fff;border:2px dashed #E3C8A8}
+.captura{margin-top:10px;padding:16px;border-radius:var(--radius);background:#fff;border:2px dashed #E3C8A8}
 .cap-texto{margin-bottom:10px}
 .campo{display:block;font-weight:600;margin-top:8px}
 .campo input{display:block;width:100%;margin-top:4px;min-height:52px;padding:12px 14px;border:2px solid #D8CCC0;border-radius:12px;font:inherit;font-size:17px;background:var(--snow);color:var(--text)}
@@ -180,3 +180,7 @@ body.travado{overflow:hidden}
 
 /* Foto real do presépio na abertura, com moldura */
 .hero-foto{display:block;max-height:none;height:auto;object-fit:cover;padding:8px;background:#fff;border-radius:16px;box-shadow:0 8px 22px rgba(43,27,18,.18);margin:12px auto 16px}
+
+/* Tela 4: botão secundário "sem deixar o número" */
+.btn-sec{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:8px;padding:8px 10px;border:2px solid #1E8A3C;border-radius:14px;background:#fff;color:#1E8A3C;font-weight:700;font-size:15px;white-space:nowrap;line-height:1.25;text-align:center;-webkit-tap-highlight-color:transparent}
+.btn-sec:active{background:#EEF7F0}

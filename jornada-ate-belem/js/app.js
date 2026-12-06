@@ -258,6 +258,7 @@ $('#formLead').addEventListener('submit', e => {
 
 $('#btnPular').addEventListener('click', () => {
   $('#ola').hidden = true;
+  px('trackCustom', 'PulouCaptura');
   mostrarTela(5);
 });
 
