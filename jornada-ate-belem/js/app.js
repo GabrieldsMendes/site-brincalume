@@ -10,7 +10,7 @@ const PRECO_OFERTA = 'R$ 20';
 /* ===== Outros dados ===== */
 const URL_PLANILHA = 'https://script.google.com/macros/s/AKfycbydQvxt-RCkBlNSrO_YsQG49O7VQw9WxsOcMmJUnXVL5wJ_uQ31NxmatbdZ8ySVWD0P/exec';
 
-const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src', 'sck'];
 const PARAMS = new URLSearchParams(location.search);
 const DEBUG = PARAMS.get('fbdebug') === '1';
 

@@ -4,7 +4,7 @@
 const CHECKOUT_UPSELL = 'https://pay.cakto.com.br/aiubqtf_1401523'; // Jornada de Férias com Jesus – R$ 20
 const INSTAGRAM_URL = 'https://www.instagram.com/brincalume_';
 
-const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src', 'sck'];
 const PARAMS = new URLSearchParams(location.search);
 const DEBUG = PARAMS.get('fbdebug') === '1';
 const $ = s => document.querySelector(s);
