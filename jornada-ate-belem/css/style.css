@@ -184,3 +184,11 @@ body.travado{overflow:hidden}
 /* Tela 4: botão secundário "sem deixar o número" */
 .btn-sec{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:8px;padding:8px 10px;border:2px solid #1E8A3C;border-radius:14px;background:#fff;color:#1E8A3C;font-weight:700;font-size:15px;white-space:nowrap;line-height:1.25;text-align:center;-webkit-tap-highlight-color:transparent}
 .btn-sec:active{background:#EEF7F0}
+
+/* Modo direto: topo da página de venda */
+.direto-topo{padding:12px 0 8px}
+.direto-topo h1{margin-top:0;font-size:25px}
+.direto-topo .hero-foto{margin:12px auto 10px}
+.data-dinamica{display:inline-block;padding:4px 12px;border-radius:99px;background:#E9F5EC;color:var(--green-t);font-weight:700;font-size:16px;line-height:1.3}
+.a-partir{margin:8px 0 10px;font-size:19px;font-weight:600}
+.a-partir strong{color:var(--red);font-size:28px;font-weight:800}

@@ -1,6 +1,12 @@
 /* Jornada até Belém – Brinca Lume */
 'use strict';
 
+/* ===== Modo da página =====
+   true  = abre direto na página de venda (Tela 5), sem quiz e sem captura de WhatsApp.
+   false = fluxo completo: abertura, quiz, resultado com captura e página de venda.
+   O código do quiz e da captura continua todo aqui; só não é usado no modo direto. */
+const MODO_DIRETO = true;
+
 /* ===== Checkout (NÃO alterar) ===== */
 const CHECKOUT_COMPLETA = 'https://pay.cakto.com.br/w3deust_1401474';
 const CHECKOUT_OFERTA   = 'https://pay.cakto.com.br/aijzpo2';   // Completa com preço especial, só no popup
@@ -124,9 +130,8 @@ function enviarLead(dados) {
 function linkComUtms(base) {
   if (!base || base === '#') { console.warn('checkout não configurado'); return null; }
   const u = new URL(base, location.href);
-  UTM_KEYS.forEach(k => {
-    const v = PARAMS.get(k);
-    if (v && !u.searchParams.has(k)) u.searchParams.set(k, v);
+  PARAMS.forEach((v, k) => {
+    if ((k.indexOf('utm_') === 0 || UTM_KEYS.indexOf(k) !== -1) && v && !u.searchParams.has(k)) u.searchParams.set(k, v);
   });
   return u.toString();
 }
@@ -156,11 +161,12 @@ function mostrarTela(n, semHistorico) {
   atualizarSticky();
 }
 window.addEventListener('popstate', e => {
+  if (MODO_DIRETO) { mostrarTela(5, true); return; }
   let n = e.state && typeof e.state.tela === 'number' ? e.state.tela : 0;
   if (n >= 4 && !estado.plano) n = 0;
   mostrarTela(n, true);
 });
-try { history.replaceState({ tela: 0 }, ''); } catch (e) { /* nada */ }
+try { history.replaceState({ tela: MODO_DIRETO ? 5 : 0 }, ''); } catch (e) { /* nada */ }
 
 /* Tela 0 */
 $('#btnStart').addEventListener('click', () => {
@@ -268,6 +274,7 @@ function entrarOferta() {
   if (ofertaIniciada) return;
   ofertaIniciada = true;
   montarDots();
+  if (MODO_DIRETO) pxUmaVez('ViewContent', false, 'track', 'ViewContent', { content_name: 'Jornada até Belém' });
 }
 
 // ViewContent: quando a pessoa chega a 50% da página de oferta
@@ -389,7 +396,8 @@ const carrossel = $('#carrossel');
 const planos = $('#planos');
 function atualizarSticky() {
   if (telaAtual !== 5) { sticky.hidden = true; return; }
-  const passouCarrossel = carrossel.getBoundingClientRect().bottom < 0;
+  const marco = MODO_DIRETO ? $('#btnDiretoPlanos') : carrossel;
+  const passouCarrossel = marco.getBoundingClientRect().bottom < 0;
   const r = planos.getBoundingClientRect();
   const meio = window.innerHeight / 2;
   const vendoPlanos = r.top < meio && r.bottom > meio; // cards ocupando o meio da tela
@@ -407,3 +415,34 @@ window.addEventListener('scroll', () => {
 window.addEventListener('resize', atualizarSticky);
 
 $('#ano').textContent = new Date().getFullYear();
+
+/* ===== Modo direto: data dinâmica (fuso de São Paulo, prazo 24/12) ===== */
+function hojeSaoPaulo() {
+  const partes = {};
+  new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' })
+    .formatToParts(new Date()).forEach(x => { partes[x.type] = x.value; });
+  return new Date(Number(partes.year), Number(partes.month) - 1, Number(partes.day));
+}
+function textoDataDinamica(hoje) {
+  const prazo = new Date(hoje.getFullYear(), 11, 24);
+  if (hoje > prazo) return '';                      // depois de 24/12: some
+  const dias = difDias(hoje, prazo) + 1;            // de hoje até 24/12, contando os dois
+  if (dias >= 15) return 'Começando hoje, seu presépio fica pronto em ' + ddmm(somaDias(hoje, 14));
+  return 'Para ficar pronto em 24/12, faça ' + Math.ceil(15 / dias) + ' peças por dia';
+}
+window.textoDataDinamica = textoDataDinamica; // para teste no console
+
+if (MODO_DIRETO) {
+  const linha = textoDataDinamica(hojeSaoPaulo());
+  const elData = $('#linhaData');
+  elData.textContent = linha;
+  elData.hidden = !linha;
+  $('#diretoTopo').hidden = false;
+  $('#faixa').hidden = true;
+  $('#btnDiretoPlanos').addEventListener('click', () => {
+    planos.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  mostrarTela(5, true);
+} else {
+  mostrarTela(0, true);
+}
