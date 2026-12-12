@@ -202,3 +202,11 @@ body.travado{overflow:hidden}
 .selos-confianca{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:4px 6px;margin:10px -12px 0;font-size:11px;font-weight:600;color:var(--muted);white-space:nowrap}
 .selos-confianca li{display:flex;align-items:center;gap:4px}
 .selos-confianca li::before{content:"✓";display:inline-flex;align-items:center;justify-content:center;flex:0 0 13px;width:13px;height:13px;border:1.5px solid var(--green);border-radius:50%;color:var(--green);font-size:9px;font-weight:800;line-height:1}
+
+/* Faixa de oferta por tempo limitado (topo da página de venda) */
+.aviso-oferta{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;background:var(--red);color:#fff}
+.aviso-texto{font-size:13px;white-space:nowrap;line-height:1.25;font-weight:600}
+.aviso-texto b{color:#FFE27A;font-weight:800}
+.aviso-cta{flex:0 0 auto;padding:7px 11px;border-radius:99px;background:#FFE27A;color:#5A1A00;font-weight:800;font-size:13px;line-height:1;white-space:nowrap;box-shadow:0 2px 0 rgba(0,0,0,.18);animation:pulsar 1.6s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.aviso-cta:active{animation:none;transform:translateY(1px)}
+@media (max-width:379px){.aviso-texto{white-space:normal}}
