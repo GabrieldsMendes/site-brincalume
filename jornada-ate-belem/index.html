@@ -39,7 +39,7 @@ if(/[?&]fbdebug=1(&|$)/.test(location.search))console.log('[fbq] track PageView'
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap">
-<link rel="preload" as="image" href="img/hero-presepio-montado.webp">
+<link rel="preload" as="image" href="img/hero-presepio-completo.webp">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -150,12 +150,20 @@ if(/[?&]fbdebug=1(&|$)/.test(location.search))console.log('[fbq] track PageView'
     <!-- Topo do MODO_DIRETO (sem quiz): foto, data, preço e botão na primeira dobra -->
     <div class="tela-hero direto-topo" id="diretoTopo" hidden>
       <div class="wrap">
-        <h1>Não deixe o Natal passar sem ensinar seu filho a <span>viver a história de Jesus</span> e guardar esse significado para a vida toda!</h1>
-        <img class="hero-img hero-foto" src="img/hero-presepio-montado.webp" width="880" height="504" fetchpriority="high"
-             alt="Criança montando o presépio de papel da Jornada até Belém sobre a mesa, com a árvore de Natal ao fundo">
+        <h1><span>+10 peças de Natal</span> sobre a história de Jesus para a criança montar</h1>
+        <img class="hero-img hero-foto" src="img/hero-presepio-completo.webp" width="900" height="675" fetchpriority="high"
+             alt="Presépio de papel montado: estábulo com estrela, Maria, José, Menino Jesus, anjo, pastor, três reis magos, animais e casinhas da Vila de Belém">
         <p class="data-dinamica" id="linhaData" hidden></p>
-        <p class="a-partir">a partir de <strong>R$ 15</strong></p>
+        <div class="preco-topo">
+          <p class="preco-de">De <s>R$ 59</s></p>
+          <p class="preco-por">por <strong>R$ 27</strong></p>
+        </div>
         <button type="button" class="btn btn-red btn-big" id="btnDiretoPlanos">Ver os planos →</button>
+        <ul class="selos-confianca" aria-label="Garantias">
+          <li>Acesso imediato</li>
+          <li>Pagamento seguro</li>
+          <li>7 dias de garantia</li>
+        </ul>
       </div>
     </div>
 
